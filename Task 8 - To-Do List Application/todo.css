@@ -1,0 +1,221 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Body */
+body {
+    background: #121212;
+    color: #e0e0e0;
+    display: flex;
+    justify-content: center;
+}
+
+/* Header */
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 10px 20px;
+    background: #1e1e1e;
+    border-bottom: 1px solid #2c2c2c;
+    z-index: 100;
+}
+
+/* Profile pic */
+.profile-pic {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+/* Header text */
+.header-text h2 {
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.header-text p {
+    font-size: 12px;
+    color: #aaa;
+}
+
+/* Container */
+.container {
+    margin-top: 100px;
+    background: #1e1e1e;
+    padding: 20px;
+    width: 360px;
+    border-radius: 12px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.5);
+    text-align: center;
+}
+
+/* Title */
+.container h1 {
+    margin-bottom: 10px;
+    font-size: 22px;
+}
+
+/* Input section */
+.input-section {
+    display: flex;
+    gap: 10px;
+    margin: 15px 0;
+}
+
+/* Input */
+#taskInput {
+    flex: 1;
+    padding: 10px;
+    background: #2a2a2a;
+    border: 1px solid #333;
+    color: #fff;
+    border-radius: 6px;
+    outline: none;
+}
+
+#taskInput:focus {
+    border-color: #555;
+}
+
+/* Button */
+#addBtn {
+    padding: 10px 14px;
+    background: #3a3a3a;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+#addBtn:hover {
+    background: #505050;
+}
+
+/* Task list */
+#taskList {
+    list-style: none;
+}
+
+/* Task item */
+#taskList li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: #2a2a2a;
+    padding: 10px;
+    margin-bottom: 8px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+#taskList li:hover {
+    background: #333;
+}
+
+/* Task text */
+#taskList li span {
+    flex: 1;
+    text-align: left;
+    font-size: 14px;
+
+    word-break: break-word;     /* break long words */
+    overflow-wrap: anywhere;    /* modern fix */
+}
+
+/* Completed task */
+.completed {
+    text-decoration: line-through;
+    color: #888;
+}
+
+#taskCounter {
+    margin-top: 10px;
+    font-size: 13px;
+    color: #aaa;
+    text-align: left;
+}
+
+.edit-btn {
+    background: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.edit-btn:hover {
+    transform: scale(1.2);
+}
+
+/* Delete button */
+.delete-btn {
+    background: #444;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete-btn:hover {
+    background: #666;
+}
+
+/* ========================= */
+/* 🔥 Custom Checkbox */
+/* ========================= */
+
+.custom-checkbox {
+    position: relative;
+    width: 22px;
+    height: 22px;
+    background: #2a2a2a;
+    border-radius: 4px;
+    cursor: pointer;
+    display: inline-block;
+}
+
+/* Hide default checkbox */
+.custom-checkbox input {
+    opacity: 0;
+    width: 0;
+    height: 0;
+}
+
+/* Lines */
+.line {
+    position: absolute;
+    width: calc(100% - 8px);
+    height: 2px;
+    left: 4px;
+    top: 50%;
+    background: #aaa;
+    transform: translateY(-50%);
+    transition: 0.3s;
+}
+
+/* Vertical line */
+.line-indicator {
+    transform: translateY(-50%) rotate(90deg);
+}
+
+/* Tick animation */
+.custom-checkbox input:checked ~ .line-indicator {
+    transform: translateY(-50%) rotate(0deg);
+}
+
+/* Optional: green tick */
+.custom-checkbox input:checked ~ .line {
+    background: #4caf50;
+}
